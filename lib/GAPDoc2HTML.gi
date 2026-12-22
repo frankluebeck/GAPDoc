@@ -403,7 +403,7 @@ end;
 ##  mathematical  symbols  are  included  via  their  position  in  a
 ##  <Q>Symbol</Q>  font. Some  graphical browsers  can be  configured
 ##  to  display  this  in  a  useful  manner,  check  <URL  Text="the
-##  Tth homepage">http://hutchinson.belmont.ma.us/tth/</URL> for more
+##  Tth homepage">http://silas.psfc.mit.edu/tth/</URL> for more
 ##  details.<P/>
 ##  
 ##  This  function works  by  running recursively  through the  document
