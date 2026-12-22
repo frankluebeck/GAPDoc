@@ -320,7 +320,7 @@ end;
 ##  be given with the argument <A>bibpath</A> (as string or directory
 ##  object, if not given the current directory is used). If the third
 ##  argument <A>gaproot</A> is given and is a string then this string
-##  is  interpreted as relative  path to &GAP;'s main root directory.
+##  is  interpreted as a relative  path to &GAP;'s main root directory.
 ##  Reference-URLs to external HTML-books  which begin with the &GAP;
 ##  root path  are then  rewritten to start  with the  given relative
 ##  path.  This  makes  the HTML-documentation  portable  provided  a
@@ -373,7 +373,7 @@ end;
 ##  
 ##  If  <A>mtrans</A>   is  set  to  <C>"MathJax"</C>   the  formulae
 ##  are  essentially  translated  as  for  &LaTeX;  documents  (there
-##  is  no  processing  of   <C>&lt;M&gt;</C>  elements  as  decribed
+##  is  no  processing  of   <C>&lt;M&gt;</C>  elements  as  described
 ##  in  <Ref   Subsect="M"/>).  Inline  formulae  are   delimited  by
 ##  <C>\(</C>  and  <C>\)</C>  and displayed  formulae  by  <C>\[</C>
 ##  and    <C>\]</C>.   With    <Package>MathJax</Package>   webpages

@@ -62,7 +62,7 @@ by unpacking inside a directory `MYGAPDIR/pkg`. (Don't forget to call `gap`
 with the `-l ";MYGAPDIR"` option or to adjust your `gap` start script.) 
 
 On UNIX/Linux you can put this package in the directory `~/.gap/pkg/` where
-is will be found by the default start script.
+it will be found by the default start script.
 
 The only drawback with this installation is  that in the HTML version of the
 package  documentation the  links to  the main  GAP

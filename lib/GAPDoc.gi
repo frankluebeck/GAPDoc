@@ -167,7 +167,7 @@ end);
 ##  The argument  <A>tree</A> must  be an XML  tree returned  by <Ref
 ##  Func="ParseTreeXMLString" /> applied to a &GAPDoc; document. This
 ##  function adds to each node  of the tree a component <C>.count</C>
-##  which is of form <C>[Chapter[, Section[, Subsection, Paragraph] ]
+##  which is of the form <C>[Chapter[, Section[, Subsection, Paragraph] ]
 ##  ]</C>.  Here  the first  three  numbers  should  be the  same  as
 ##  produced  by the &LaTeX; version of the document. Text before the
 ##  first chapter  is counted as  chapter <C>0</C> and  similarly for

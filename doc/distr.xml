@@ -77,7 +77,7 @@ whole file stored under the name <C>Filename</C> in the file system.
 </Item>
 
 <Item>
-These substitutions are done recursively (although one should probably avoid to use this extensively).
+These substitutions are done recursively (although one should probably avoid using this extensively).
 </Item>
 </List>
 
@@ -104,7 +104,7 @@ almost any  programming language  which does this  gathering of  text pieces
 and  the  substitutions.  In  &GAPDoc;  there is  the  &GAP;  function  <Ref
 Func="ComposedDocument"/> which does this.<P/>
 
-Note that the XML-tag-like  markup we have used here is  not a legal XML
+Note that the XML-tag-like  markup we have used here is  not legal XML
 markup, since  the hash character is  not allowed in element  names. The
 mechanism  described  here is  a  preprocessing  step which  composes  a
 document.

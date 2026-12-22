@@ -31,8 +31,8 @@ in Chapter&nbsp;<Ref Chap="ch:conv"/>.
 
 The definition  of the  &GAPDoc; format uses  XML, the  <Q>eXtendible Markup
 Language</Q>.  This  is a  standard  (defined  by  the W3C  consortium,  see
-<URL>https://www.w3c.org</URL>) which lays down a syntax for adding markup to
-a document  or to  some data.  It allows to  define document  structures via
+<URL>https://www.w3.org</URL>) which lays down a syntax for adding markup to
+a document  or to  some data.  It allows one to  define document  structures via
 introducing markup <E>elements</E> and  certain relations between them. This
 is done  in a  <E>document type  definition</E>. The  file <F>gapdoc.dtd</F>
 contains such  a document  type definition  and is the  central part  of the
@@ -46,7 +46,7 @@ the &GAPDoc; document type, and give pointers to more details in later parts
 of this documentation. <P/>
 
 In the last Section&nbsp;<Ref Sect="sec:faq" /> of this introductory chapter
-we try  to answer some general  questions about the decisions  which lead to
+we try  to answer some general  questions about the decisions  which led to
 the &GAPDoc; package. 
 
 </Section>
@@ -62,14 +62,14 @@ Appendix&nbsp;<Ref Appendix="app:3k+1" /> and give some explanations.
 
 This line just tells a human  reader and computer programs that the file
 is a document with XML markup and  that the text is encoded in the UTF-8
-character set (other common encodings are ASCII or ISO-8895-X encodings).  
+character set (other common encodings are ASCII or ISO-8859-X encodings).  
 
 <Listing Type="from 3k+1.xml">
 <![CDATA[<!--   A complete "fake package" documentation   
 -->
 ]]></Listing>
 
-Everything   in    a   XML    file   between    <Q><C>&lt;!--</C></Q>   and
+Everything   in    an   XML    file   between    <Q><C>&lt;!--</C></Q>   and
 <Q><C>--></C></Q> is a comment and not part of the document content.
 
 <Listing Type="from 3k+1.xml">
@@ -194,7 +194,7 @@ These   elements   are   used  similarly   to   <Q>\chapter</Q>   and
 <Q>\section</Q> in &LaTeX;.  But note that the explicit  end tags are
 necessary here.
 <P/>
-The sectioning commands allow to assign an optional attribute <Q>Label</Q>.
+The sectioning commands allow one to assign an optional attribute <Q>Label</Q>.
 This can be used for referring to a section inside the document. 
 <P/>
 The text of the first section starts  as follows. The whitespace in the text
@@ -249,7 +249,7 @@ document is produced with the empty element
 ]]></Listing>
 
 close  to  the end  of  our  example  file. The  attribute  <Q>Databases</Q>
-give  the name(s)  of the  database  (<F>.bib</F>) files  which contain  the
+gives  the name(s)  of the  database  (<F>.bib</F>) files  which contain  the
 references.
 <P/>
 
