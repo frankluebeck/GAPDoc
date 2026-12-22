@@ -1154,7 +1154,7 @@ end);
 ##  
 ##  For both  arguments, <A>elementname</A>  and <A>restype</A>, it  is also
 ##  possible  to give  lists of  the described  ones for  installing several
-##  handler at once. <P/>
+##  handlers at once. <P/>
 ##  
 ##  The   argument   <A>handler</A>   must   be   a   function   with   five
 ##  arguments  of the  form  <A>handler</A><C>(entry,  r, restype,  strings,

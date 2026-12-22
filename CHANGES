@@ -232,7 +232,7 @@
 
 - The LaTeX/PDF manuals use less colors by default.
 
-- The tables of content contain now references and index (not convinced
+- The tables of contents contain now references and index (not convinced
   that this is ok, but was often requested). 
 
 - Preferred style for viewing the HTML manuals can be configured by the user
@@ -260,7 +260,7 @@
 - Added more hooks and simplified customization of LaTeX/PDF manuals
   (see "SetGapDocLaTeXOptions"). 
   
-- PDF-verison is now by default generated with bookmarks (for acroread and 
+- PDF-version is now by default generated with bookmarks (for acroread and 
   other viewers), but such that they are not opened by default.
 
 - Fixed a bug when displaying multiple hits while ANSI_COLORS=false.
@@ -282,7 +282,7 @@
   be changed by setting GAPDoc2LaTeXProcs.MaxIndexEntryWidth).
 
 - Improved the \description environment in LaTeX output using the
-  enumitem LaTeX packages. Now works with very long labels.
+  enumitem LaTeX package. Now works with very long labels.
 
 - Now a warning is given if ComposedDocument finds several pieces of
   documentation with the same label.
@@ -329,7 +329,7 @@
 - XML parser: 
   - Could show wrong line number for original position of code with error.
   - Now the ":" is allowed in element and attribute names, this allows
-    to implement utilities for dealing with XML name spaces
+    one to implement utilities for dealing with XML name spaces
     (http://www.w3.org/TR/2006/REC-xml-names-20060816/).
 
 - Corrected bug in normalization of argument lists (if "," was used as
@@ -376,7 +376,7 @@
     compatibility). Now just write characters in content and attribute
     values directly, except for math elements which contain LaTeX code.
   - A <ManSection> does now allow an optional <Heading> (I would not like
-    if this would be used extensively, but can be sensible for ManSections
+    it if this would be used extensively, but can be sensible for ManSections
     which explain several commands.) 
   - <Index> does now allow an optional <Subkey> element to specify subkeys with
     further markup (not possible in 'Subkey' attribute).
@@ -477,7 +477,7 @@
     - can take a record with entity definitions as argument (and a bug was
       fixed that the entity dictionary for the parser was not reset before
       parsing).
-    - these is a new command ParseTreeXMLFile which reads the document from
+    - there is a new command ParseTreeXMLFile which reads the document from
       a file.
 
 - Improved the documentation which markup is allowed in attribute values

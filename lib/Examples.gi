@@ -28,17 +28,17 @@
 ##  on the argument <A>units</A> several examples are collected in one list.
 ##  Recognized values for <A>units</A> are <C>"Chapter"</C>, <C>"Section"</C>,
 ##  <C>"Subsection"</C> or <C>"Single"</C>. The latter means that each example
-##  is in a separate list. For all other value of <A>units</A> just one list
+##  is in a separate list. For all other values of <A>units</A> just one list
 ##  with all examples is returned.<P/>
 ##  
 ##  The arguments <A>path</A>, <A>main</A> and <A>files</A> of <Ref
 ##  Func="ExtractExamples"/> are the same as for <Ref Func="ComposedDocument"/>.
-##  This function first contructs and parses the &GAPDoc; document and then
+##  This function first constructs and parses the &GAPDoc; document and then
 ##  applies <Ref Func="ExtractExamplesXMLTree"/>.<P/>
 ##  
 ##  If the optional argument <A>withLog</A> is given and <K>true</K> then
 ##  <C>&lt;Log></C> elements are handled like <C>&lt;Example></C> elements.
-##  This allows to put examples which can only run under certain conditions,
+##  This allows one to put examples which can only run under certain conditions,
 ##  e.g., when certain external programs are available, into <C>&lt;Log></C>
 ##  elements. (Put example code which should also not be included by this
 ##  variant into <C>&lt;Listing></C> elements.)
@@ -207,7 +207,7 @@ end);
 ##  to <K>true</K> then the differences are also printed before the function
 ##  returns.<P/>
 ##  
-##  The arguments of the function <Ref Func="TestManualExamples"/> is either
+##  The arguments of the function <Ref Func="TestManualExamples"/> are either
 ##  a parse tree of a &GAPDoc; document or the information to build and parse
 ##  such a document. The function extracts all examples in <C>"Single"</C>
 ##  units and applies <Ref Func="TestExamplesString"/> to them.<P/>
@@ -368,7 +368,7 @@ fi;
 ##  The value must be a positive integer which is used as screen width when
 ##  running the examples. As mentioned above, the default is 72 which is a
 ##  sensible value for the text version of the &GAPDoc; document used
-##  in a 80 character wide terminal.
+##  in an 80 character wide terminal.
 ##  </Item>
 ##  <Mark><C>ignoreComments</C></Mark>
 ##  <Item>

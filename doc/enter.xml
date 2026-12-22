@@ -236,7 +236,7 @@ document if  all the formal rules  described in this section  are fulfilled.
 But  this  says  nothing  about  the   content  of  the  document.  To  give
 this  content  a  meaning  one  needs  a  declaration  of  the  element  and
 corresponding  attribute  names as  well  as  of  named entities  which  are
-allowed.  Furthermore there  may be  restrictions how  such elements  can be
+allowed.  Furthermore there  may be  restrictions on how  such elements  can be
 nested. This <E>definition of an XML  based markup language</E> is done in a
 <Q>document  type  definition</Q>.  An  XML  document  which  contains  only
 elements and entities declared in such  a document type definition and obeys
@@ -320,7 +320,7 @@ is processed in a well defined way for text terminal or HTML output. The
 <Q><C>Display</C></Q>  element  also  has  an attribute  such  that  its
 content is processed as in <Q><C>M</C></Q> elements.<P/>
 
-Note that the content of these element is &LaTeX; code, but  
+Note that the content of these elements is &LaTeX; code, but  
 the special  characters
 <Q><C>&lt;</C></Q>  and <Q><C>&amp;</C></Q>  for XML  must be  entered via
 the  entities described  in&nbsp;<Ref  Subsect="XMLspchar"/> or  by using  a

@@ -610,7 +610,7 @@ end);
 ##  XML-entities do not need to be provided, and for &GAPDoc; documents
 ##  the entity definitions from  <C>gapdoc.dtd</C> are automatically
 ##  provided. Entities in the document's <C>&lt;!DOCTYPE</C> declaration
-##  are parsed and also need not to be provided here. The argument
+##  are parsed and also need not be provided here. The argument
 ##  <A>entitydict</A> must be a record where each component name is an entity
 ##  name (without the surrounding &amp; and ;) to which  is assigned its
 ##  substitution string.<P/>
@@ -829,7 +829,7 @@ end);
 ##  XML  code which  is  equivalent to  the  code which  was  parsed to  get
 ##  <A>tree</A>. And  <C>positions</C> is  a list of  lists of  four numbers
 ##  <C>[eltb, elte, contb,  conte]</C>. There is one such list  for each XML
-##  element occuring in <C>string</C>, where <C>eltb</C> and <C>elte</C> are
+##  element occurring in <C>string</C>, where <C>eltb</C> and <C>elte</C> are
 ##  the begin  and end position of  this element in <C>string</C>  and where
 ##  <C>contb</C> and <C>conte</C> are begin  and end position of the content
 ##  of this element, or both are <C>0</C> if there is no content.<P/>
@@ -942,7 +942,7 @@ end;
 ##  code  or  a   pair  <C>[string,  positions]</C>  as   returned  by  <Ref
 ##  Func="StringXMLElement"/>. The argument <A>entities</A> specifies entity
 ##  names  (without the  surrounding <A>&amp;</A>  and <C>;</C>)  and their
-##  substitution strings, either  a list of pairs of strings  or as a record
+##  substitution strings, either  a list of pairs of strings  or a record
 ##  with the names as components and the substitutions as values.<P/>
 ##  
 ##  This   function   tries   to  substitute   non-intersecting   parts   of
@@ -1066,7 +1066,7 @@ end);
 ##  XML document, see <Ref Func="ParseTreeXMLFile"/>. 
 ##  This function returns a list of all subnodes of <A>tree</A> (possibly 
 ##  including <A>tree</A>) of elements with name given in the list of strings
-##  <A>eltnames</A>. Use <C>"PCDATA"</C> as name for leave nodes which contain 
+##  <A>eltnames</A>. Use <C>"PCDATA"</C> as name for leaf nodes which contain 
 ##  the actual text of the document. As an abbreviation <A>eltnames</A> can also
 ##  be a string which is then put in a one element list.
 ##  </Description>

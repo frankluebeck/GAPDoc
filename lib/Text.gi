@@ -186,7 +186,7 @@ MakeImmutable(TextAttr);
 ##  a string of length <A>len</A> consisting of copies of <A>c</A>.
 ##  <P/>
 ##  In the variant <Ref Func="RepeatedUTF8String" /> the argument <A>c</A>
-##  is considered as string in UTF-8 encoding, and it can also be specified
+##  is considered as a string in UTF-8 encoding, and it can also be specified
 ##  as unicode string or character, see <Ref Oper="Unicode" />. The result is 
 ##  a string in UTF-8 encoding which has visible width <A>len</A> as explained
 ##  in <Ref Func="WidthUTF8String"/>. 
@@ -1169,7 +1169,7 @@ fi;
 ##  Text="RFC&#160;2045">https://www.rfc-editor.org/rfc/rfc2045</URL>.<P/>
 ##  
 ##  The second function  has the reverse functionality. Here  we also accept
-##  the characters  <C>-_</C> instead of  <C>+/</C> as last  two 
+##  the characters  <C>-_</C> instead of  <C>+/</C> as the last  two 
 ##  characters.  Whitespace is ignored.
 ##  
 ##  <Example>

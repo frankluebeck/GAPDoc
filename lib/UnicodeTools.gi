@@ -720,7 +720,7 @@ end);
 ##  special characters (e.g., any &LaTeX; commands) as they are.<P/>
 ##  <C>"LaTeXUTF8"</C> does not give a warning about unicode characters
 ##  without explicit translation, instead it translates the character
-##  to its <C>UTF-8</C> encoding. Make sure to setup your &LaTeX; document such
+##  to its <C>UTF-8</C> encoding. Make sure to set up your &LaTeX; document such
 ##  that all these characters are understood.<P/>
 ##  <C>"LaTeXUTF8leavemarkup"</C> is a combination of the last two variants.<P/>
 ##  
@@ -734,7 +734,7 @@ end);
 ##  The  argument  <A>ustr</A>  and  the  result  are  unicode  strings,  if
 ##  <A>encoding</A>  is <C>"ASCII"</C>  then  all  non-ASCII characters  are
 ##  translated,  otherwise only  the  non-latin1 characters.  If the  string
-##  <C>"single"</C> in  an argument  then only substitutions  are considered
+##  <C>"single"</C> is  an argument  then only substitutions  are considered
 ##  which don't make  the result string longer. The  translations are stored
 ##  in a sorted  list <C>SimplifiedUnicodeTable</C>. Its entries  are of the
 ##  form <C>[codepoint, trans1, trans2,  ...]</C>. Here <C>trans1</C> and so

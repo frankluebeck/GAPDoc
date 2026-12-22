@@ -158,7 +158,7 @@ Section&nbsp;<Ref Sect="MakeDoc"/>. It checks the <C>.log</C> file from
 the call of <C>pdflatex</C> and reports if there are errors, warnings or
 overfull boxes.<P/>
 
-<Emph>Note:</Emph> If this function works for you depends on your
+<Emph>Note:</Emph> Whether this function works for you depends on your
 operating system and installed software. It will probably work on most
 <C>UNIX</C> systems with a standard &LaTeX; installation. If the
 function doesn't work for you look at the source code and adjust it to

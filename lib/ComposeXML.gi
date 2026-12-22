@@ -29,7 +29,7 @@
 ##  The  argument <A>path</A>  must be  a  path to  some directory  (as
 ##  string or  directory object),  <A>main</A> the name  of a  file and
 ##  <A>source</A> a list  of file names. These file  names are relative
-##  to <A>path</A>,  except they  start with  <C>"/"</C> to  specify an
+##  to <A>path</A>,  except if they  start with  <C>"/"</C> to  specify an
 ##  absolute  path or  they  start with  <C>"gap://"</C>  to specify  a
 ##  file  relative  to the  &GAP;  roots  (see <Ref  Func="FilenameGAP"
 ##  />). The  document is  constructed via  the mechanism  described in
@@ -288,7 +288,7 @@ end);
 ##  <Returns>file name as string or fail</Returns>
 ##  <Description>
 ##  
-##  This functions  returns the full path  of a file with  name <A>fname</A>
+##  This function  returns the full path  of a file with  name <A>fname</A>
 ##  relative to a  &GAP; root path, or  <K>fail</K> if such a  file does not
 ##  exist. The  argument <A>fname</A> can  optionally start with  the prefix
 ##  <C>"gap://"</C> which will be removed.

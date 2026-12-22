@@ -74,7 +74,7 @@ InstallValue(GAPDoc2LaTeXProcs, rec());
 ##  
 ##  Former   versions  of   &GAPDoc;  supported   some  XML   processing
 ##  instructions to add some extra lines  to the preamble of the &LaTeX;
-##  document. Its use is now deprecated, use the much more flexible <Ref
+##  document. Their use is now deprecated, use the much more flexible <Ref
 ##  Func="SetGapDocLaTeXOptions" /> instead:
 ##  
 ##  The    default   layout    of    the    resulting   documents    can
